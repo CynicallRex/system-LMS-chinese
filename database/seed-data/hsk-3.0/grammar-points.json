@@ -1,0 +1,112 @@
+{
+    "metadata": {
+        "name": "Catálogo inicial de gramática HSK 3.0",
+        "syllabus_version": "HSK3.0-2025",
+        "source_name": "HSK 考试大纲 — Syllabus for the Chinese Proficiency Test",
+        "source_document": "HSK-3.0-vocabulary-characters-grammar-2025-11.pdf",
+        "source_license": null,
+        "notes": "Lote inicial de lecciones didácticas. La numeración es interna y no representa una numeración oficial de apartados."
+    },
+    "grammar_points": [
+        {
+            "level": 1,
+            "number": 11,
+            "title": "Palabras de ubicación y posición",
+            "slug": "hsk1-palabras-ubicacion-posicion",
+            "explanation_es": "El temario incluye palabras de posición como 上、下、里、外、前 y 后. Estas expresiones permiten indicar dónde se encuentra algo o situar una referencia en el espacio.",
+            "structure": "Referencia espacial + 上 / 下 / 里 / 外 / 前 / 后; la estructura completa depende de la expresión.",
+            "usage_notes": "Ejemplo: 桌子上有一本书。Zhuōzi shàng yǒu yì běn shū. — Hay un libro sobre la mesa.",
+            "common_mistakes": "Confundir estas expresiones con preposiciones españolas y omitir el sustantivo de referencia cuando la construcción lo necesita."
+        },
+        {
+            "level": 1,
+            "number": 12,
+            "title": "Clasificación y estructura de las frases",
+            "slug": "hsk1-estructura-tipos-frases",
+            "explanation_es": "El esquema oficial incluye estructuras coordinadas, modificadoras, verbo-objeto y sujeto-predicado. Reconocerlas ayuda a comprender cómo se combinan las palabras para formar expresiones más largas.",
+            "structure": "Tipos del temario: 联合短语、偏正短语、动宾短语、主谓短语.",
+            "usage_notes": "Ejemplo de estructura verbo-objeto: 看书 kàn shū — leer un libro. Es un ejemplo ilustrativo de la categoría 动宾短语.",
+            "common_mistakes": "Suponer que las palabras deben seguir siempre el orden de una traducción literal al español."
+        },
+        {
+            "level": 1,
+            "number": 13,
+            "title": "Funciones dentro de la oración",
+            "slug": "hsk1-funciones-oracion",
+            "explanation_es": "El temario identifica funciones como sujeto, predicado, objeto, modificador nominal, adverbial y complemento. Estas categorías describen el papel que desempeñan los elementos dentro de una oración.",
+            "structure": "主语 sujeto；谓语 predicado；宾语 objeto；定语 modificador nominal；状语 adverbial；补语 complemento.",
+            "usage_notes": "Esta lección introduce las categorías del documento. Los patrones y ejemplos específicos deben estudiarse en las lecciones dedicadas a cada construcción.",
+            "common_mistakes": "Confundir la función de una palabra en la oración con su clase gramatical."
+        },
+        {
+            "level": 1,
+            "number": 14,
+            "title": "Tipos básicos de oración",
+            "slug": "hsk1-tipos-basicos-oracion",
+            "explanation_es": "El esquema distingue oraciones declarativas, interrogativas, imperativas y exclamativas. También clasifica las oraciones simples según la estructura de su predicado.",
+            "structure": "陈述句 declarativa；疑问句 interrogativa；祈使句 imperativa；感叹句 exclamativa.",
+            "usage_notes": "Ejemplos ilustrativos: 我是学生。— Soy estudiante. 你忙吗？— ¿Estás ocupado? 请坐。— Por favor, siéntate.",
+            "common_mistakes": "Clasificar una oración únicamente por su puntuación española sin tener en cuenta su función comunicativa."
+        },
+        {
+            "level": 1,
+            "number": 15,
+            "title": "Oraciones con dos objetos",
+            "slug": "hsk1-oraciones-dos-objetos",
+            "explanation_es": "El temario incluye la construcción de doble objeto, en la que un verbo puede aparecer seguido de dos complementos con funciones diferentes.",
+            "structure": "Sujeto + verbo + objeto 1 + objeto 2.",
+            "usage_notes": "La construcción general está incluida en el temario oficial. Los verbos concretos y las condiciones de uso requieren ejemplos específicos para evitar generalizaciones.",
+            "common_mistakes": "Suponer que cualquier verbo admite dos objetos o cambiar su orden sin comprobar el patrón verbal."
+        },
+        {
+            "level": 1,
+            "number": 16,
+            "title": "Oraciones con acciones encadenadas",
+            "slug": "hsk1-oraciones-acciones-encadenadas",
+            "explanation_es": "El temario incluye 连动句, construcciones en las que aparecen varios verbos relacionados dentro de una misma oración. La relación puede expresar una secuencia de acciones, finalidad o manera.",
+            "structure": "Sujeto + verbo 1 + verbo 2; la relación entre las acciones depende de la construcción.",
+            "usage_notes": "El documento distingue casos en que una acción precede a otra y casos en que la primera indica la finalidad o manera de la siguiente.",
+            "common_mistakes": "Insertar automáticamente una conjunción española entre cada verbo o asumir que todas las secuencias verbales expresan lo mismo."
+        },
+        {
+            "level": 1,
+            "number": 17,
+            "title": "Oraciones de existencia y ubicación",
+            "slug": "hsk1-oraciones-existencia-ubicacion",
+            "explanation_es": "El esquema oficial incluye 存现句, construcciones para expresar existencia o presentar algo en un lugar. Una estructura recogida en el documento combina una expresión de lugar, 有, una expresión de cantidad y un sustantivo.",
+            "structure": "Lugar + 有 + expresión de cantidad + sustantivo.",
+            "usage_notes": "Ejemplo: 桌子上有一本书。Zhuōzi shàng yǒu yì běn shū. — Hay un libro sobre la mesa.",
+            "common_mistakes": "Usar automáticamente una estructura equivalente a «estar» en español cuando se quiere presentar la existencia de algo."
+        },
+        {
+            "level": 1,
+            "number": 18,
+            "title": "Las dos funciones de 了 en el temario",
+            "slug": "hsk1-dos-funciones-le",
+            "explanation_es": "El documento distingue 了1, asociado al aspecto completivo, y 了2, asociado al cambio de estado. Esta distinción es importante porque la partícula no equivale siempre al pasado español.",
+            "structure": "了1: partícula aspectual en una construcción verbal; 了2: partícula relacionada con un cambio de situación. La posición depende de la oración.",
+            "usage_notes": "El PDF identifica ambas funciones por separado. Los ejemplos deben interpretarse según la construcción y el contexto, no mediante una única traducción fija.",
+            "common_mistakes": "Tratar 了1 y 了2 como si fueran una sola regla idéntica o traducir ambas siempre como un tiempo pasado."
+        },
+        {
+            "level": 1,
+            "number": 19,
+            "title": "Expresar números ordinales y cantidades de dinero",
+            "slug": "hsk1-ordinales-dinero",
+            "explanation_es": "El temario incluye la expresión de cantidades numéricas, dinero y ordinales. Para formar un ordinal se recoge el patrón 第 + numeral.",
+            "structure": "Ordinal: 第 + numeral. Las cantidades de dinero siguen patrones numéricos y unidades monetarias.",
+            "usage_notes": "Ejemplo: 第一 dì-yī — primero. Las unidades y el orden de las expresiones monetarias se estudiarán con ejemplos adicionales.",
+            "common_mistakes": "Omitir 第 al formar un ordinal con este patrón o asumir que las cantidades monetarias siguen exactamente el orden de las palabras en español."
+        },
+        {
+            "level": 1,
+            "number": 20,
+            "title": "Oraciones con conectores de coordinación",
+            "slug": "hsk1-oraciones-coordinadas",
+            "explanation_es": "El temario incluye oraciones coordinadas sin conectores explícitos y patrones paralelos como ……，也…… y ……，还…….",
+            "structure": "Proposición 1 + 也 + proposición 2; proposición 1 + 还 + proposición 2, según el significado.",
+            "usage_notes": "也 suele expresar también; 还 puede añadir información y tiene otros usos según el contexto. La selección del conector debe responder al sentido de la oración.",
+            "common_mistakes": "Tratar 也 y 还 como equivalentes en todas las situaciones o añadir conectores sin atender a la relación entre las proposiciones."
+        }
+    ]
+}

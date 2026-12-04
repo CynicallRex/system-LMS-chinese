@@ -1,0 +1,112 @@
+{
+  "metadata": {
+    "name": "Catálogo de gramática HSK 1 — Lote 3",
+    "syllabus_version": "HSK3.0-2025",
+    "source_name": "HSK 考试大纲 — Syllabus for the Chinese Proficiency Test",
+    "source_document": "HSK-3.0-vocabulary-characters-grammar-2025-11.pdf",
+    "source_license": null,
+    "notes": "Lote didáctico complementario. Numeración interna; no representa una numeración oficial de apartados."
+  },
+  "grammar_points": [
+    {
+      "level": 1,
+      "number": 21,
+      "title": "Prefijos y sufijos básicos",
+      "slug": "hsk1-prefijos-sufijos-basicos",
+      "explanation_es": "El temario incluye elementos que se colocan antes o después de una base léxica. Entre ellos aparecen 小—, 第—, —们 y —边. Su función depende de la palabra y del contexto.",
+      "structure": "小 + base; 第 + numeral; pronombre o sustantivo + 们; expresión de lugar + 边",
+      "usage_notes": "第 se utiliza para formar ordinales, como 第一. 们 aparece en determinados plurales de personas, como 我们. 边 participa en expresiones de posición, como 旁边.",
+      "common_mistakes": "No añadir 们 indiscriminadamente a cualquier sustantivo; no confundir 第, que forma ordinales, con un número cardinal."
+    },
+    {
+      "level": 1,
+      "number": 22,
+      "title": "Pronombres personales y demostrativos",
+      "slug": "hsk1-pronombres-personales-demostrativos",
+      "explanation_es": "Los pronombres personales identifican a las personas o entidades de las que se habla. Los demostrativos permiten señalar personas, objetos o lugares próximos y lejanos.",
+      "structure": "我、你、您、他、她、它、我们、你们、他们；这、那、这儿、那儿、这里、那里、这些、那些",
+      "usage_notes": "El temario incluye pronombres personales y demostrativos, así como formas con 这 y 那. La elección depende de quién habla, a quién se dirige y qué se señala.",
+      "common_mistakes": "Confundir 这 y 那; olvidar que 他、她 y 它 se distinguen por escrito aunque su pronunciación sea igual."
+    },
+    {
+      "level": 1,
+      "number": 23,
+      "title": "Números y expresiones de cantidad",
+      "slug": "hsk1-numeros-expresiones-cantidad",
+      "explanation_es": "Los numerales permiten expresar cantidades y combinarse con clasificadores. En HSK 1 también se estudian formas como 二 y 两, además de 半、百 y 千.",
+      "structure": "numeral + clasificador + sustantivo; 两 + clasificador + sustantivo; 半 + unidad de cantidad o tiempo",
+      "usage_notes": "La selección entre 二 y 两 depende de la construcción. Para contar objetos, normalmente se utiliza un clasificador entre el numeral y el sustantivo.",
+      "common_mistakes": "Omitir el clasificador cuando la construcción lo requiere; usar 二 y 两 como si fueran intercambiables en todos los contextos."
+    },
+    {
+      "level": 1,
+      "number": 24,
+      "title": "Adverbios de grado",
+      "slug": "hsk1-adverbios-grado",
+      "explanation_es": "Los adverbios de grado expresan intensidad o valoración. El temario de HSK 1 incluye 非常、很、太、真 y 有（一）点儿.",
+      "structure": "adverbio de grado + adjetivo; 太 + adjetivo + 了; 有一点儿 + adjetivo",
+      "usage_notes": "很 puede acompañar a un adjetivo en una oración descriptiva. 太……了 suele expresar un grado elevado y, según el contexto, sorpresa o valoración.",
+      "common_mistakes": "Traducir cada adverbio con una única equivalencia española; ignorar que el contexto y la entonación pueden cambiar el matiz."
+    },
+    {
+      "level": 1,
+      "number": 25,
+      "title": "Adverbios de alcance, tiempo y frecuencia",
+      "slug": "hsk1-adverbios-alcance-tiempo-frecuencia",
+      "explanation_es": "El programa incluye adverbios que expresan alcance, tiempo, frecuencia, relación entre acciones y negación. Entre ellos aparecen 都、在、正在、再、还、也、不 y 没有.",
+      "structure": "sujeto + adverbio + predicado; sujeto + 在/正在 + verbo; sujeto + 也/还 + predicado",
+      "usage_notes": "La posición del adverbio suele ser anterior al verbo o al elemento que modifica. 在 y 正在 también se utilizan para presentar acciones en curso.",
+      "common_mistakes": "Colocar automáticamente el adverbio al final de la oración; confundir el uso temporal de 再 con otros usos de la palabra."
+    },
+    {
+      "level": 1,
+      "number": 26,
+      "title": "Preposiciones y conjunciones básicas",
+      "slug": "hsk1-preposiciones-conjunciones-basicas",
+      "explanation_es": "El temario distingue el uso de 在 para introducir tiempo o lugar, 和 y 对 para introducir relaciones con otras personas o elementos, y 和 como conector de palabras o grupos de palabras.",
+      "structure": "在 + tiempo/lugar + predicado; 和 + persona; 对 + persona/objeto; elemento A + 和 + elemento B",
+      "usage_notes": "和 puede expresar una relación entre elementos o unir palabras y grupos de palabras. La función concreta debe identificarse a partir de la estructura completa.",
+      "common_mistakes": "Suponer que 和 siempre cumple una única función; confundir el lugar que ocupa una expresión temporal o locativa con el sujeto de la oración."
+    },
+    {
+      "level": 1,
+      "number": 27,
+      "title": "La partícula estructural 的",
+      "slug": "hsk1-particula-estructural-de",
+      "explanation_es": "的 conecta una expresión modificadora con un sustantivo y aparece, entre otros usos básicos, en expresiones de posesión.",
+      "structure": "poseedor + 的 + sustantivo; modificador + 的 + sustantivo",
+      "usage_notes": "El elemento anterior a 的 especifica o describe al sustantivo siguiente. En expresiones sencillas de posesión, el poseedor suele preceder a 的.",
+      "common_mistakes": "Omitir 的 cuando la estructura lo necesita; confundir la partícula estructural 的 con las partículas modales de escritura similar."
+    },
+    {
+      "level": 1,
+      "number": 28,
+      "title": "Partículas modales y exclamación",
+      "slug": "hsk1-particulas-modales-exclamacion",
+      "explanation_es": "El temario recoge 吗、呢、吧 y 喂. Las partículas modales aparecen al final de determinadas oraciones y contribuyen a expresar el tipo de pregunta, la actitud o el matiz comunicativo.",
+      "structure": "oración + 吗; expresión o pregunta + 呢; propuesta o petición + 吧; 喂 al iniciar una llamada o dirigirse a alguien",
+      "usage_notes": "吗 se utiliza en preguntas de sí o no. 吧 puede suavizar una propuesta o petición. 呢 tiene varios usos que deben aprenderse con ejemplos.",
+      "common_mistakes": "Añadir 吗 a preguntas que ya utilizan una palabra interrogativa sin revisar la estructura; tratar 吧 y 呢 como si tuvieran el mismo significado."
+    },
+    {
+      "level": 1,
+      "number": 29,
+      "title": "Frases cuantitativas, preposicionales y locativas",
+      "slug": "hsk1-frases-cuantitativas-preposicionales-locativas",
+      "explanation_es": "El temario identifica estructuras de cantidad, grupos preposicionales y grupos locativos. Estos elementos pueden funcionar dentro de una oración para expresar cantidad, relación o ubicación.",
+      "structure": "numeral + clasificador; preposición + complemento; expresión de lugar + elemento situado",
+      "usage_notes": "Una frase puede contener varios elementos que cumplen funciones diferentes. Para analizarla, conviene identificar el núcleo y la relación que expresa cada grupo.",
+      "common_mistakes": "Confundir un grupo de palabras con una oración completa; asumir que todos los grupos locativos siguen exactamente el mismo patrón."
+    },
+    {
+      "level": 1,
+      "number": 30,
+      "title": "Complemento de cantidad de acción",
+      "slug": "hsk1-complemento-cantidad-accion",
+      "explanation_es": "El temario incluye el complemento de cantidad de acción, que expresa cuántas veces se realiza una acción. Este contenido se estudiará con ejemplos sencillos y diferenciándolo de los clasificadores de sustantivos.",
+      "structure": "sujeto + verbo + complemento de cantidad",
+      "usage_notes": "El documento menciona el patrón verbo + complemento de cantidad de acción. La lección deberá mostrar ejemplos adecuados y explicar su uso en contexto antes de publicarse.",
+      "common_mistakes": "Confundir la cantidad de veces que ocurre una acción con la cantidad de objetos; memorizar una fórmula sin identificar qué información aporta."
+    }
+  ]
+}
